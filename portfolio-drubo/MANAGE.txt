@@ -1,0 +1,22 @@
+FINAL MANAGE: Auth rotation, cookie hardening, frontend auth, upload tests, CI/CD deploy
+
+
+Key security notes:
+- In production, set secure=True for cookies (in backend set response.set_cookie(... secure=True)) and serve via HTTPS.
+- Use a strong JWT_SECRET stored in your environment or secrets manager.
+- The backend stores refresh token jti values in DB (collection: refresh_tokens) and revokes them on rotation/logout.
+
+Running tests:
+- Backend: pytest -q backend/tests
+- Frontend: (jest) configure and run npm test in frontend
+
+GitHub Actions deploy:
+- Set VERCEL_TOKEN, VERCEL_ORG_ID, VERCEL_PROJECT_ID in repository secrets to enable frontend deploy.
+- For Render, configure a service or use Render CLI with API key (store in secrets) to deploy backend container.
+
+Seed script:
+- docker exec -it <backend_container> python app/scripts/seed.py
+
+Notes:
+- The frontend auth uses a short-lived access token in memory and relies on the HttpOnly refresh cookie for silent refresh.
+- For production, ensure CORS origins limited and cookies secure/samesite configured correctly.

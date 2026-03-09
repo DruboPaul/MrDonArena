@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+*.db
+*.sqlite3
+.git/
+.gitignore
+test_*.py
+*.csv
+credentials.txt
+test_credentials.md

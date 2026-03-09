@@ -1,0 +1,5 @@
+{
+    "database": {
+        "mongo_uri": "mongodb+srv://pdrubo064_db_user:pZrgiWUnMlAxBmZ5@cluster0.srrj8si.mongodb.net/?appName=Cluster0"
+    }
+}

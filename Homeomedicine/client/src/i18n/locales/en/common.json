@@ -1,0 +1,86 @@
+{
+    "common": {
+        "login": "Login",
+        "logout": "Logout",
+        "email": "Email",
+        "password": "Password",
+        "phone": "Phone Number",
+        "submit": "Submit",
+        "cancel": "Cancel",
+        "save": "Save Changes",
+        "edit": "Edit",
+        "delete": "Delete",
+        "search": "Search",
+        "loading": "Loading...",
+        "error": "Error",
+        "signup": "Sign Up",
+        "noAccount": "Don't have an account?",
+        "whatsapp": "WhatsApp Number"
+    },
+    "nav": {
+        "home": "Home",
+        "centreName": "B. S. Homeopathic Centre",
+        "bookAppointment": "Book Appointment",
+        "medicines": "Medicines",
+        "ourDoctors": "Our Doctors",
+        "gallery": "Gallery",
+        "goBack": "Go Back",
+        "myCart": "My Cart",
+        "orders": "Orders",
+        "profile": "Profile",
+        "dashboard": "Dashboard"
+    },
+    "footer": {
+        "tagline": "Trusted institution of 50 millesimal method medicines",
+        "address": "320/17 Puratan Girja, below Jahed Boarding (West side of Lal Dighi), Chittagong",
+        "quickLinks": "Quick Links",
+        "support": "Support & Appointments",
+        "medicineCatalog": "Medical Catalog",
+        "ourDoctors": "Our Doctors",
+        "photoGallery": "Photo Gallery",
+        "checkoutPortal": "Checkout Portal",
+        "visitingHours": "Visiting Hours: 11AM-2PM, 4PM-8:30PM",
+        "closed": "Friday Closed",
+        "femaleDoctor": "Female doctor available for female patients if needed",
+        "whatsapp": "WhatsApp",
+        "messenger": "Messenger"
+    },
+    "doctors": {
+        "badge": "Our Medical Team",
+        "title": "Meet Our",
+        "titleHighlight": "Expert Doctors",
+        "description": "Our experienced homeopathic practitioners provide personalized treatment with years of expertise in natural and holistic medicine.",
+        "bookAppointment": "Book Appointment",
+        "years": "Years+",
+        "loadingDoctors": "Loading doctors...",
+        "noDoctors": "No doctors are currently available"
+    },
+    "gallery": {
+        "badge": "Activity Gallery",
+        "title": "Our",
+        "titleHighlight": "Activity Gallery",
+        "description": "Explore our centre activities, medicine preparation processes, events and patient care initiatives.",
+        "allPhotos": "All Photos",
+        "loadingGallery": "Loading gallery...",
+        "noPhotos": "No photos available yet",
+        "medicinePreparation": "Medicine Preparation",
+        "centreActivities": "Centre Activities",
+        "events": "Events",
+        "patientCare": "Patient Care"
+    },
+    "doctor": {
+        "platformName": "B.S. Homeopathic Centre",
+        "welcome": "Welcome, Doctor",
+        "recentOrders": "Recent Orders",
+        "cart": "Cart",
+        "checkout": "Checkout",
+        "total": "Total",
+        "orderPlaced": "Order placed successfully"
+    },
+    "admin": {
+        "management": "Management",
+        "doctors": "Doctors",
+        "analytics": "Analytics",
+        "settings": "System Settings"
+    }
+}
