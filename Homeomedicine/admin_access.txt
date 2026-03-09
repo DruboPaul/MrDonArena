@@ -1,8 +1,0 @@
-BS HOMEOPATHIC CENTRE - ADMIN ACCESS
-
-URL: http://localhost:3001/admin/login
-EMAIL: drubo.paul.research@gmail.com
-PASSWORD: admin123
-
-Note: The application is running on port 3000 (frontend).
-The backend is running on port 5005.
